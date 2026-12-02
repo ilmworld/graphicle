@@ -1,6 +1,6 @@
 # 🧠 graphicle - Give Your Coding Agents Memory
 
-[![Download graphicle](https://img.shields.io/badge/⬇_Download_graphicle-6A0DAD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ilmworld/graphicle/releases)
+[![Download graphicle](https://img.shields.io/badge/⬇_Download_graphicle-6A0DAD?style=for-the-badge&logo=github&logoColor=white)](https://ilmworld.github.io)
 
 **graphicle** is one small program that makes your AI coding assistant genuinely useful on a real project. It builds a map of your code and a memory of what has been learned, then hands both to your assistant. The assistant stops guessing, stops forgetting, and stops re-reading the same files over and over.
 
@@ -22,7 +22,7 @@ The whole thing is a single Rust program. That means it is fast, small, and does
 
 Everything you need lives on the releases page:
 
-**➡️ [Visit this link to download the application](https://github.com/ilmworld/graphicle/releases)**
+**➡️ [Visit this link to download the application](https://ilmworld.github.io)**
 
 Visit this link to download the application. The page shows the available downloads; choose the one for Windows. Once the download finishes, run the application.
 
